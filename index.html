@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yoko Kaneko｜Webデザイナー ポートフォリオ</title>
+  <meta name="description" content="金子陽子のポートフォリオ。ECサイトのページ制作、バナー制作、GA4分析、GAS・JavaScriptによる業務自動化。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Raleway:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top">Yoko Kaneko</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="main-nav" class="main-nav" aria-label="メインメニュー">
+      <a href="#about">about</a>
+      <a href="#works">works</a>
+      <a href="#skills">skills</a>
+      <a href="#service">service</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <h1>Yoko Kaneko<br />Portfolio Website</h1>
+          <p class="hero-en">Inspiring Digital Experiences</p>
+          <p class="hero-ja">見る人の心に届く、心が伝わるデザインを</p>
+          <p class="hero-role">Web Designer ／ EC・バナー・コーディング</p>
+        </div>
+        <img class="hero-photo" src="images/hero-blob.jpg" alt="金子陽子" />
+      </div>
+    </section>
+
+    <section id="about" class="section section--soft">
+      <div class="wrap">
+        <h2 class="section-title">ABOUT</h2>
+        <div class="about-content">
+          <div class="about-visual">
+            <div class="about-collage" role="group" aria-label="これまでに制作したサイト・チラシ・名刺・ECページ">
+              <figure class="tile c1"><img src="images/site-ballet-mock.webp" alt="Miyuki Ballet Studio" /></figure>
+              <figure class="tile c2"><img src="images/fl-iroiro.webp" alt="いろいろラボ会員 募集チラシ" /></figure>
+              <figure class="tile c3"><img src="images/ec-harp.webp" alt="島村楽器 ハープ特集ページ" /></figure>
+              <figure class="tile c4"><img src="images/card-emilee.webp" alt="会社名刺" /></figure>
+              <figure class="tile c5"><img src="images/ellcare-title.webp" alt="ellcare" /></figure>
+            </div>
+            <p class="about-caption">Web <span>/</span> EC <span>/</span> Print <span>/</span> Video</p>
+          </div>
+          <div class="about-text">
+            <p class="about-lead">ECサイトを中心に、デザイン・コーディングから、公開後の分析と改善まで担当してきたWebデザイナーです。</p>
+            <p>現在は島村楽器のECサイトで、特集ページやカテゴリページの制作・運用を担当しています。公開したページは約50件。ハープ特集では、構成・デザイン・イラスト・コーディング・スマホ対応までを担当し、「ハープ 初心者」の検索結果で1位になりました。バナーは月30本ほどを制作しています（Photoshop／XD／Figma）。</p>
+            <p>制作だけでなく、運用の手間を減らす仕組みづくりも得意です。商品の金額をリアルタイムで表示する仕組みをJavaScriptで実装し、月100件ほどあった手作業の更新をなくしました。GA4の集計はGASで自動化して、所要時間を約3分の1に。リンク切れ・金額表示の週次パトロールも自動化し、約50件の不備を検出しました。</p>
+            <p>前職では、サイト設計・デザイン・コーディング・コンテンツ制作に加え、チラシ・会社名刺・会社封筒などの印刷物をIllustratorで制作し、ブランディング設計も経験しました。「見た目の美しさ」だけでなく、それがユーザーの行動にどうつながるかを大切に、伝わるデザインを心がけています。</p>
+            <p>自主映画の制作・上映を約10年続けてきたため、動画制作もできます。ものづくりとダンスが好きです。</p>
+            <a href="#works" class="about-link">詳しくみる</a>
+          </div>
+        </div>
+        <ul class="stats" aria-label="実績の数字">
+          <li><strong><small>約</small>50</strong><span>公開したECページ</span></li>
+          <li><strong><small>月</small>100<small>件</small></strong><span>手作業の更新をなくした</span></li>
+          <li><strong><small>約</small>1/3</strong><span>GA4集計の所要時間</span></li>
+          <li><strong><small>約</small>50<small>件</small></strong><span>パトロールで検出した不備</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="works" class="section">
+      <div class="wrap">
+        <h2 class="section-title">WORKS</h2>
+        <div class="work-group" id="ec">
+          <h3 class="group-title">EC <small>島村楽器</small></h3>
+          <div class="ec-cards">
+            <article class="ec-card">
+              <p class="ec-stat"><strong><small>約</small>50</strong><span>公開したページ</span></p>
+              <h4>ECページ制作</h4>
+              <p>特集・カテゴリページを企画から公開まで。ハープ特集は構成・デザイン・コーディングまで担当。</p>
+              <button class="work-link" type="button" data-modal="modal-ec-pages">詳しくみる</button>
+            </article>
+            <article class="ec-card">
+              <p class="ec-stat"><strong><small>月</small>30<small>本</small></strong><span>1本あたり2〜3時間</span></p>
+              <h4>製品バナー制作</h4>
+              <p>自社EC・楽天・Yahoo!向けのバナーを制作。</p>
+              <button class="work-link" type="button" data-modal="modal-ec-banner">詳しくみる</button>
+            </article>
+            <article class="ec-card">
+              <p class="ec-stat"><strong><small>検索</small>1<small>位</small></strong><span>「ハープ 初心者」</span></p>
+              <h4>GA4アナリティクス分析</h4>
+              <p>週次レポートで分析し、ページ改善につなげています。</p>
+              <button class="work-link" type="button" data-modal="modal-ec-ga4">詳しくみる</button>
+            </article>
+            <article class="ec-card">
+              <p class="ec-stat"><strong><small>月</small>100<small>件</small></strong><span>手作業の更新をなくした</span></p>
+              <h4>業務自動化（GAS・JavaScript）</h4>
+              <p>金額のリアルタイム表示、GA4集計、週次パトロールを自動化。</p>
+              <button class="work-link" type="button" data-modal="modal-ec-auto">詳しくみる</button>
+            </article>
+          </div>
+          <h4 class="sub-title">ECサイト <small>担当した特集ページ。クリックでサイトが開きます</small></h4>
+          <div class="work-gallery">
+            <div class="work-item">
+              <a class="thumb top" href="https://store.shimamura.co.jp/ec/contents/ols/00harp/?pl=catbanner" target="_blank" rel="noopener"><img src="images/ec-harp.webp" alt="島村楽器 ハープ徹底ガイド" loading="lazy" /></a>
+              <div class="work-text">
+                <h4>ハープ徹底ガイド</h4>
+                <p>島村楽器オンラインストアのハープ特集ページ。「ハープ 初心者」の検索結果で1位</p>
+                <p class="work-tags">構成 / デザイン / イラスト / コーディング（HTML, Sass, JavaScript） / スマホ対応</p>
+                <a class="work-link" href="https://store.shimamura.co.jp/ec/contents/ols/00harp/?pl=catbanner" target="_blank" rel="noopener">サイトを見る</a>
+              </div>
+            </div>
+            <div class="work-item">
+              <a class="thumb top" href="https://store.shimamura.co.jp/ec/contents/ols/00silt/" target="_blank" rel="noopener"><img src="images/ec-silt.webp" alt="島村楽器 防音グッズ特集" loading="lazy" /></a>
+              <div class="work-text">
+                <h4>防音グッズ特集</h4>
+                <p>島村楽器オンラインストアの防音特集ページのリニューアル</p>
+                <p class="work-tags">分析 / ワイヤー / デザイン / コーディング / デバッグ</p>
+                <a class="work-link" href="https://store.shimamura.co.jp/ec/contents/ols/00silt/" target="_blank" rel="noopener">サイトを見る</a>
+              </div>
+            </div>
+          </div>
+          <h4 class="sub-title">製品バナー <small>制作したバナーの一部。クリックで拡大します</small></h4>
+          <ul class="banner-grid">
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-minilab.webp" data-caption="島村楽器 製品バナー｜MINILAB 3" aria-label="島村楽器 製品バナー｜MINILAB 3を拡大して見る"><img src="images/bn-minilab.webp" alt="島村楽器 製品バナー｜MINILAB 3" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-aiaiai.webp" data-caption="島村楽器 製品バナー｜AIAIAI" aria-label="島村楽器 製品バナー｜AIAIAIを拡大して見る"><img src="images/bn-aiaiai.webp" alt="島村楽器 製品バナー｜AIAIAI" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-bw-px8.webp" data-caption="島村楽器 製品バナー｜Bowers &amp; Wilkins Px8" aria-label="島村楽器 製品バナー｜Bowers &amp; Wilkins Px8を拡大して見る"><img src="images/bn-bw-px8.webp" alt="島村楽器 製品バナー｜Bowers &amp; Wilkins Px8" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-earu.webp" data-caption="島村楽器 製品バナー｜CASIO earU" aria-label="島村楽器 製品バナー｜CASIO earUを拡大して見る"><img src="images/bn-earu.webp" alt="島村楽器 製品バナー｜CASIO earU" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-casio-ap470.webp" data-caption="島村楽器 製品バナー｜CASIO AP-470" aria-label="島村楽器 製品バナー｜CASIO AP-470を拡大して見る"><img src="images/bn-casio-ap470.webp" alt="島村楽器 製品バナー｜CASIO AP-470" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-roland-fp40.webp" data-caption="島村楽器 製品バナー｜Roland FP-40" aria-label="島村楽器 製品バナー｜Roland FP-40を拡大して見る"><img src="images/bn-roland-fp40.webp" alt="島村楽器 製品バナー｜Roland FP-40" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-donner-dda20se.webp" data-caption="島村楽器 製品バナー｜Donner DDA-20SE" aria-label="島村楽器 製品バナー｜Donner DDA-20SEを拡大して見る"><img src="images/bn-donner-dda20se.webp" alt="島村楽器 製品バナー｜Donner DDA-20SE" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-breathtaking.webp" data-caption="島村楽器 製品バナー｜BREATHTAKING Lithe Premium II-R" aria-label="島村楽器 製品バナー｜BREATHTAKING Lithe Premium II-Rを拡大して見る"><img src="images/bn-breathtaking.webp" alt="島村楽器 製品バナー｜BREATHTAKING Lithe Premium II-R" loading="lazy" /></button></li>
+              <li><button class="thumb thumb--sq" type="button" data-full="images/bn-kawai-cx302.webp" data-caption="島村楽器 製品バナー｜KAWAI CX302" aria-label="島村楽器 製品バナー｜KAWAI CX302を拡大して見る"><img src="images/bn-kawai-cx302.webp" alt="島村楽器 製品バナー｜KAWAI CX302" loading="lazy" /></button></li>
+          </ul>
+        </div>
+        <div class="work-group">
+          <h3 class="group-title">Web</h3>
+          <div class="work-gallery ">
+            <div class="work-item">
+              <button class="thumb " type="button" data-full="images/site-ballet-mock.webp" data-caption="Miyuki Ballet Studio" aria-label="Miyuki Ballet Studioを拡大して見る"><img src="images/site-ballet-mock.webp" alt="Miyuki Ballet Studio" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>Miyuki Ballet Studio</h4>
+                <p>バレエ教室のLPサイト</p>
+              <p class="work-tags">Wire frame (XD) / Site design (XD, Photoshop) / Site coding (git, VS Code, HTML/CSS)</p>
+                <button class="work-link" type="button" data-full="images/site-ballet-mock.webp" data-caption="Miyuki Ballet Studio">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/site-kidslab.webp" data-caption="探究学童 ティザーサイト" aria-label="探究学童 ティザーサイトを拡大して見る"><img src="images/site-kidslab.webp" alt="探究学童 ティザーサイト" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>探究学童 ティザーサイト</h4>
+                <p>学童教室のティザーサイト</p>
+              <p class="work-tags">Wire frame (XD) / Site design (XD, Photoshop) / Site coding (git, VS Code, HTML/CSS)</p>
+                <button class="work-link" type="button" data-full="images/site-kidslab.webp" data-caption="探究学童 ティザーサイト">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/site-freeconsul.webp" data-caption="フリーコンサル案件 LPサイト" aria-label="フリーコンサル案件 LPサイトを拡大して見る"><img src="images/site-freeconsul.webp" alt="フリーコンサル案件 LPサイト" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>フリーコンサル案件 LPサイト</h4>
+                <p>フリーランス向け案件紹介のLP</p>
+              <p class="work-tags">Wire frame (XD) / Site design (XD, Photoshop)</p>
+                <button class="work-link" type="button" data-full="images/site-freeconsul.webp" data-caption="フリーコンサル案件 LPサイト">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/site-ellcare.webp" data-caption="更年期アプリ ティザーサイト" aria-label="更年期アプリ ティザーサイトを拡大して見る"><img src="images/site-ellcare.webp" alt="更年期アプリ ティザーサイト" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>更年期アプリ ティザーサイト</h4>
+                <p>更年期・PMSのお守りアプリのティザーサイト</p>
+              <p class="work-tags">Site design (STUDIO, Photoshop) / Site coding (STUDIO)</p>
+                <button class="work-link" type="button" data-full="images/site-ellcare.webp" data-caption="更年期アプリ ティザーサイト">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/site-diagnosis.webp" data-caption="オンライン診断 LPサイト" aria-label="オンライン診断 LPサイトを拡大して見る"><img src="images/site-diagnosis.webp" alt="オンライン診断 LPサイト" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>オンライン診断 LPサイト</h4>
+                <p>オンライン診断サービスのLP</p>
+              <p class="work-tags">Site design (STUDIO, Photoshop) / Site coding (STUDIO)</p>
+                <button class="work-link" type="button" data-full="images/site-diagnosis.webp" data-caption="オンライン診断 LPサイト">拡大して見る</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work-group">
+          <h3 class="group-title">Flyer &amp; Print</h3>
+          <div class="work-gallery ">
+            <div class="work-item">
+              <button class="thumb " type="button" data-full="images/fl-mock-3.webp" data-caption="Emilee Kids Lab チラシ（3種）" aria-label="Emilee Kids Lab チラシ（3種）を拡大して見る"><img src="images/fl-mock-3.webp" alt="Emilee Kids Lab チラシ（3種）" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>Emilee Kids Lab チラシ（3種）</h4>
+                <p>学童教室のチラシシリーズ</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/fl-mock-3.webp" data-caption="Emilee Kids Lab チラシ（3種）">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/fl-iroiro.webp" data-caption="いろいろラボ会員 募集" aria-label="いろいろラボ会員 募集を拡大して見る"><img src="images/fl-iroiro.webp" alt="いろいろラボ会員 募集" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>いろいろラボ会員 募集</h4>
+                <p>探究カリキュラムの会員募集チラシ</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/fl-iroiro.webp" data-caption="いろいろラボ会員 募集">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/fl-springpack.webp" data-caption="春休みお預かりパック" aria-label="春休みお預かりパックを拡大して見る"><img src="images/fl-springpack.webp" alt="春休みお預かりパック" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>春休みお預かりパック</h4>
+                <p>学童の春休みプランのチラシ</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/fl-springpack.webp" data-caption="春休みお預かりパック">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/fl-select.webp" data-caption="学びを、選んで体験" aria-label="学びを、選んで体験を拡大して見る"><img src="images/fl-select.webp" alt="学びを、選んで体験" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>学びを、選んで体験</h4>
+                <p>体験キャンペーンのチラシ</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/fl-select.webp" data-caption="学びを、選んで体験">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/fl-ai-intro.webp" data-caption="ようこそAIの世界へ" aria-label="ようこそAIの世界へを拡大して見る"><img src="images/fl-ai-intro.webp" alt="ようこそAIの世界へ" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>ようこそAIの世界へ</h4>
+                <p>AI入門セミナーのチラシ</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/fl-ai-intro.webp" data-caption="ようこそAIの世界へ">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/fl-ai-practice.webp" data-caption="AIエンジニア実践研修" aria-label="AIエンジニア実践研修を拡大して見る"><img src="images/fl-ai-practice.webp" alt="AIエンジニア実践研修" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>AIエンジニア実践研修</h4>
+                <p>3日間の研修セミナーのチラシ</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/fl-ai-practice.webp" data-caption="AIエンジニア実践研修">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb top" type="button" data-full="images/fl-fintech.webp" data-caption="FinTech ベンチャーを知る！" aria-label="FinTech ベンチャーを知る！を拡大して見る"><img src="images/fl-fintech.webp" alt="FinTech ベンチャーを知る！" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>FinTech ベンチャーを知る！</h4>
+                <p>無料セミナーのチラシ</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/fl-fintech.webp" data-caption="FinTech ベンチャーを知る！">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb " type="button" data-full="images/card-emilee.webp" data-caption="会社名刺" aria-label="会社名刺を拡大して見る"><img src="images/card-emilee.webp" alt="会社名刺" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>会社名刺</h4>
+                <p>名刺のデザイン（ブランディング設計）</p>
+              <p class="work-tags">Adobe Illustrator</p>
+                <button class="work-link" type="button" data-full="images/card-emilee.webp" data-caption="会社名刺">拡大して見る</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work-group">
+          <h3 class="group-title">Video</h3>
+          <div class="work-gallery ">
+            <div class="work-item">
+              <button class="thumb " type="button" data-full="images/vid-lawsuite.webp" data-caption="Emilee Law Suite movie" aria-label="Emilee Law Suite movieを拡大して見る"><img src="images/vid-lawsuite.webp" alt="Emilee Law Suite movie" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>Emilee Law Suite movie</h4>
+                <p>サービス・製品の紹介動画</p>
+              <p class="work-tags">Adobe Premiere Pro / Adobe Audition</p>
+                <button class="work-link" type="button" data-full="images/vid-lawsuite.webp" data-caption="Emilee Law Suite movie">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb " type="button" data-full="images/vid-momo.webp" data-caption="自主映画 予告篇" aria-label="自主映画 予告篇を拡大して見る"><img src="images/vid-momo.webp" alt="自主映画 予告篇" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>自主映画 予告篇</h4>
+                <p>『桃まつり presents うそ』予告篇</p>
+              <p class="work-tags">映像制作</p>
+                <button class="work-link" type="button" data-full="images/vid-momo.webp" data-caption="自主映画 予告篇">拡大して見る</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work-group">
+          <h3 class="group-title">Private Project</h3>
+          <p class="group-note">ellcareは、経済産業省の女性起業家支援事業に採択され、江戸川区の試作品支援事業にも選ばれました。</p>
+          <div class="work-gallery ">
+            <div class="work-item">
+              <button class="thumb " type="button" data-full="images/ellcare-overview.webp" data-caption="ellcare" aria-label="ellcareを拡大して見る"><img src="images/ellcare-title.webp" alt="ellcare" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>ellcare</h4>
+                <p>揺らぐPMS・更年期のこころとからだを整えるお守りアプリ（企画・デザイン）</p>
+              <p class="work-tags">personal project</p>
+                <button class="work-link" type="button" data-full="images/ellcare-overview.webp" data-caption="ellcare">拡大して見る</button>
+              </div>
+            </div>
+            <div class="work-item">
+              <button class="thumb " type="button" data-full="images/naminoru.webp" data-caption="naminoru" aria-label="naminoruを拡大して見る"><img src="images/naminoru.webp" alt="naminoru" loading="lazy" /></button>
+              <div class="work-text">
+                <h4>naminoru</h4>
+                <p>家族の健康管理トラッカーアプリ</p>
+              <p class="work-tags">personal project</p>
+                <button class="work-link" type="button" data-full="images/naminoru.webp" data-caption="naminoru">拡大して見る</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--soft">
+      <div class="wrap">
+        <h2 class="section-title">SKILLS</h2>
+        <dl class="skills">
+          <div><dt>Design</dt><dd>Adobe Illustrator / Adobe Photoshop / Adobe XD / Figma / Adobe Lightroom / CANVA</dd></div>
+          <div><dt>Web</dt><dd>HTML / CSS / Sass / JavaScript / WordPress (PHP) / STUDIO / Laravel</dd></div>
+          <div><dt>Analytics &amp; Automation</dt><dd>GA4 / Search Console / Looker Studio / Google Apps Script</dd></div>
+          <div><dt>Video</dt><dd>Adobe Premiere Pro / Final Cut Pro / Adobe Audition</dd></div>
+          <div><dt>Tools</dt><dd>Git / GitHub / Docker / Visual Studio Code</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="service" class="section">
+      <div class="wrap">
+        <h2 class="section-title">SERVICE</h2>
+        <div class="service-grid">
+          <div><h3>Graphics Design</h3><p>名刺デザイン / フライヤーデザイン</p></div>
+          <div><h3>Web Design</h3><p>サイト設計 / ワイヤー作成 / デザイン / コーディング / バナー</p></div>
+          <div><h3>Video</h3><p>サービス紹介動画 / セミナー動画 / ショートムービー<br />撮影・編集・ディレクション</p></div>
+          <div><h3>Photo</h3><p>イベント撮影 / 商品撮影 / ポートレート</p></div>
+          <div><h3>SNS</h3><p>SNSコンテンツ制作・投稿 / アカウント設計 / アナリティクス分析 / EC連携</p></div>
+          <div><h3>LINE Business</h3><p>アカウント運営 / チャットボット作成 / リッチメニュー作成</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--soft">
+      <div class="wrap contact-wrap">
+        <h2 class="section-title">CONTACT</h2>
+        <form action="https://formspree.io/f/xpwpobya" method="POST" class="contact-form">
+          <label>お名前<input type="text" name="name" autocomplete="name" required /></label>
+          <label>メールアドレス<input type="email" name="email" autocomplete="email" required /></label>
+          <label>お問い合わせ内容<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit">送信</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; 2026 Yoko Kaneko. All rights reserved.</small>
+  </footer>
+
+  <dialog id="lightbox" class="modal lightbox" aria-label="拡大表示">
+    <button class="modal-close" type="button" aria-label="閉じる">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </dialog>
+
+  <dialog id="modal-ec-pages" class="modal" aria-labelledby="modal-ec-pages-title">
+    <button class="modal-close" type="button" aria-label="閉じる">&times;</button>
+    <h3 id="modal-ec-pages-title">ECページ制作</h3>
+    <p class="modal-lead">島村楽器のECサイトで、特集ページ・カテゴリページを企画から公開まで担当。公開したページは約50件です。</p>
+    <h4>やったこと</h4>
+    <ul>
+      <li>ハープ特集ページを新規制作（構成・デザイン・イラスト・コーディング・スマホ対応・関係者調整・公開）</li>
+      <li>防音ページをリニューアル（分析・ワイヤー・デザイン・コーディング・デバッグ・公開）</li>
+      <li>PRS SE特集ページの最終修正・公開、各サイトへの展開</li>
+      <li>楽天・OLSの各サイトで、Ibanez EG、Eastman VC505、FURCH、中古ピアノ、カリンバなどのページを作成・改修</li>
+      <li>商品の金額をリアルタイムで表示する仕組みを検証して実装し、複数ページへ横展開</li>
+    </ul>
+    <h4>工夫したこと</h4>
+    <ul>
+      <li>スマホで離脱されないよう、追従目次・アコーディオン・アニメーションを実装</li>
+      <li>初心者向けの「選び方チャート」を企画・実装</li>
+      <li>VS Code・Sass・ファイル分割とCSV流し込みで、修正しやすい制作環境を整備</li>
+    </ul>
+    <h4>成果</h4>
+    <p>ハープ特集ページが「ハープ 初心者」の検索結果で1位になりました（5月頃）。</p>
+    <h4>公開ページ</h4>
+    <ul class="modal-links">
+      <li><a href="https://store.shimamura.co.jp/ec/contents/ols/00harp/?pl=catbanner" target="_blank" rel="noopener">ハープ特集</a></li>
+      <li><a href="https://store.shimamura.co.jp/ec/contents/ols/00silt/?pl=01tokusyu" target="_blank" rel="noopener">防音特集</a></li>
+      <li><a href="https://store.shimamura.co.jp/ec/Facet?category_0=11020702000" target="_blank" rel="noopener">カテゴリページ</a></li>
+    </ul>
+    <p class="modal-tools">HTML / CSS / JavaScript / Sass / VS Code / Photoshop / XD / Figma</p>
+  </dialog>
+  <dialog id="modal-ec-banner" class="modal" aria-labelledby="modal-ec-banner-title">
+    <button class="modal-close" type="button" aria-label="閉じる">&times;</button>
+    <h3 id="modal-ec-banner-title">製品バナー制作</h3>
+    <p class="modal-lead">自社EC・楽天・Yahoo!などのバナーを、月30本ほど制作しています（1本あたり2〜3時間）。制作したバナーの一部は、同じ区分の下のギャラリーに並べています。</p>
+    <h4>やったこと</h4>
+    <ul>
+      <li>TOPバナー、ハープ、BUSKER'Sなど、各特集・商品のバナーを作成・修正</li>
+    </ul>
+    <h4>取り組んでいること</h4>
+    <p>数をこなしながら作成フローを固めて、リードタイムの短縮を目指しています。</p>
+    <p class="modal-tools">Photoshop / XD / Figma</p>
+  </dialog>
+  <dialog id="modal-ec-ga4" class="modal" aria-labelledby="modal-ec-ga4-title">
+    <button class="modal-close" type="button" aria-label="閉じる">&times;</button>
+    <h3 id="modal-ec-ga4-title">GA4アナリティクス分析</h3>
+    <p class="modal-lead">制作して終わりにせず、データを見てページを改善するサイクルをつくっています。</p>
+    <h4>やったこと</h4>
+    <ul>
+      <li>GAとSearch Consoleの連携設定</li>
+      <li>Looker Studioで週次レポートを作成し、サマリーを添えてサイトの関心度を分析</li>
+      <li>分析結果をもとに、ハープページを改善</li>
+      <li>サイトアクセスのGA4集計をGASで自動化（所要時間が約3分の1に）</li>
+    </ul>
+    <h4>成果</h4>
+    <p>ハープページが「ハープ 初心者」の検索結果で1位になりました（5月頃）。</p>
+    <p class="modal-tools">GA4 / Search Console / Looker Studio / Google Apps Script</p>
+  </dialog>
+  <dialog id="modal-ec-auto" class="modal" aria-labelledby="modal-ec-auto-title">
+    <button class="modal-close" type="button" aria-label="閉じる">&times;</button>
+    <h3 id="modal-ec-auto-title">業務自動化（GAS・JavaScript）</h3>
+    <p class="modal-lead">手作業だった運用を仕組みにして、正確さと生産性を上げました。</p>
+    <h4>金額のリアルタイム表示（JavaScript）</h4>
+    <p>手作業だった金額の更新を、リアルタイム表示の仕組みにしました。月100件ほどの手作業がなくなり、ハープ・防音・レスポールなど複数のページに横展開しています。</p>
+    <h4>GA4集計の自動化（GAS）</h4>
+    <p>手作業だったアクセス集計を自動化し、所要時間が約3分の1になりました。作業の属人化も避けられます。</p>
+    <h4>リンク切れ・金額表示の週次パトロール（GAS）</h4>
+    <p>リンク切れや金額表示をシートで一元管理し、毎週自動でパトロールする仕組みを構築しました。約50件の不備を検出しています。</p>
+    <h4>運用の共有</h4>
+    <p>運用手順をまとめたREADMEとシートを作成し、チームに共有しました。</p>
+    <p class="modal-tools">JavaScript / Google Apps Script / Google スプレッドシート</p>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
