@@ -75,7 +75,7 @@
             <article class="ec-card">
               <p class="ec-stat"><strong><small>約</small>50</strong><span>公開したページ</span></p>
               <h4>ECページ制作</h4>
-              <p>特集・カテゴリページを企画から公開まで。ハープ特集は構成・デザイン・コーディングまで担当。</p>
+              <p>特集・カテゴリページを企画から公開まで。ハープ特集・エレキギターのブランドページなどを担当。</p>
               <button class="work-link" type="button" data-modal="modal-ec-pages">詳しくみる</button>
             </article>
             <article class="ec-card">
@@ -362,28 +362,34 @@
   <dialog id="modal-ec-pages" class="modal" aria-labelledby="modal-ec-pages-title">
     <button class="modal-close" type="button" aria-label="閉じる">&times;</button>
     <h3 id="modal-ec-pages-title">ECページ制作</h3>
-    <p class="modal-lead">島村楽器のECサイトで、特集ページ・カテゴリページを企画から公開まで担当。公開したページは約50件です。</p>
+    <p class="modal-lead">島村楽器のECサイトで、特集ページ・カテゴリページの企画から公開までを担当しています。公開したページは約50件です。</p>
     <h4>やったこと</h4>
     <ul>
-      <li>ハープ特集ページを新規制作（構成・デザイン・イラスト・コーディング・スマホ対応・関係者調整・公開）</li>
-      <li>防音ページをリニューアル（分析・ワイヤー・デザイン・コーディング・デバッグ・公開）</li>
-      <li>PRS SE特集ページの最終修正・公開、各サイトへの展開</li>
-      <li>楽天・OLSの各サイトで、Ibanez EG、Eastman VC505、FURCH、中古ピアノ、カリンバなどのページを作成・改修</li>
-      <li>商品の金額をリアルタイムで表示する仕組みを検証して実装し、複数ページへ横展開</li>
+      <li>ハープ特集ページを新規制作（ワイヤー設計・デザイン・レスポンシブコーディング・スマホでの挙動調整・関係者との調整・公開）</li>
+      <li>防音特集ページをリニューアル（競合分析・ワイヤー設計・デザイン・レスポンシブコーディング・デバッグ・公開）</li>
+      <li>エレキギターカテゴリーの「ピックアップブランド」ページを順次リニューアル（見やすいレイアウトへの改善・下位分類の整理・回遊性の向上）。PRSは特に見た目にこだわって制作</li>
+      <li>楽天・島村楽器オンラインストア（OLS）向けに、商品ページを制作・展開</li>
+      <li>商品価格をリアルタイムで表示する仕組みを検証・実装し、複数ページへ横展開</li>
+      <li>既存ページをSEO・回遊性・わかりやすさの観点で見直し、GA4のエンゲージメント向上に取り組む</li>
     </ul>
     <h4>工夫したこと</h4>
     <ul>
-      <li>スマホで離脱されないよう、追従目次・アコーディオン・アニメーションを実装</li>
-      <li>初心者向けの「選び方チャート」を企画・実装</li>
-      <li>VS Code・Sass・ファイル分割とCSV流し込みで、修正しやすい制作環境を整備</li>
+      <li>スマホでの離脱を防ぐため、追従目次・アコーディオン・アニメーションを実装</li>
+      <li>初心者が迷わず選べるよう「選び方チャート」を企画・実装</li>
+      <li>VS Code・Sass・ファイル分割・CSV流し込みで、修正しやすい制作環境を整備</li>
     </ul>
     <h4>成果</h4>
-    <p>ハープ特集ページが「ハープ 初心者」の検索結果で1位になりました（5月頃）。</p>
+    <ul>
+      <li>ハープ特集ページが「ハープ 初心者」の検索結果で1位を獲得（2026年5月頃）</li>
+      <li>PRSのブランドページが「PRS エレキギター」の検索結果で1位（2026年11月時点）</li>
+    </ul>
     <h4>公開ページ</h4>
     <ul class="modal-links">
       <li><a href="https://store.shimamura.co.jp/ec/contents/ols/00harp/?pl=catbanner" target="_blank" rel="noopener">ハープ特集</a></li>
       <li><a href="https://store.shimamura.co.jp/ec/contents/ols/00silt/?pl=01tokusyu" target="_blank" rel="noopener">防音特集</a></li>
-      <li><a href="https://store.shimamura.co.jp/ec/Facet?category_0=11020702000" target="_blank" rel="noopener">カテゴリページ</a></li>
+      <li><a href="https://store.shimamura.co.jp/ec/Facet?category_0=11020702000&amp;pl=catbrand_eg" target="_blank" rel="noopener">エレキギター ブランドページ 1</a></li>
+      <li><a href="https://store.shimamura.co.jp/ec/Facet?category_0=11020806000&amp;pl=catbrand_eg" target="_blank" rel="noopener">エレキギター ブランドページ 2</a></li>
+      <li><a href="https://store.shimamura.co.jp/ec/Facet?category_0=11020409070" target="_blank" rel="noopener">エレキギター ブランドページ 3</a></li>
     </ul>
     <p class="modal-tools">HTML / CSS / JavaScript / Sass / VS Code / Photoshop / XD / Figma</p>
   </dialog>
@@ -411,7 +417,7 @@
       <li>サイトアクセスのGA4集計をGASで自動化（所要時間が約3分の1に）</li>
     </ul>
     <h4>成果</h4>
-    <p>ハープページが「ハープ 初心者」の検索結果で1位になりました（5月頃）。</p>
+    <p>ハープページが「ハープ 初心者」の検索結果で1位になりました（2026年5月頃）。PRSのブランドページも「PRS エレキギター」で1位です（2026年11月時点）。</p>
     <p class="modal-tools">GA4 / Search Console / Looker Studio / Google Apps Script</p>
   </dialog>
   <dialog id="modal-ec-auto" class="modal" aria-labelledby="modal-ec-auto-title">
