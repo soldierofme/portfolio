@@ -55,9 +55,42 @@
       if (!lb || typeof lb.showModal !== 'function') return;
       lbImg.src = btn.getAttribute('data-full');
       lbImg.alt = btn.getAttribute('data-caption') || '';
+      lbImg.hidden = false;
+      if (lbVideo) { lbVideo.hidden = true; lbVideo.innerHTML = ''; }
+      lb.classList.remove('is-video');
       lbCap.textContent = btn.getAttribute('data-caption') || '';
       lb.showModal();
     });
+  });
+
+  // ===== 動画のサムネイルを押したら、その場で動画を再生 =====
+  var lbVideo = document.getElementById('lightbox-video');
+  document.querySelectorAll('[data-video]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var id = btn.getAttribute('data-video');
+      // ポップアップが使えないブラウザではYouTubeを別タブで開く
+      if (!lb || !lbVideo || typeof lb.showModal !== 'function') {
+        window.open('https://youtu.be/' + id, '_blank', 'noopener');
+        return;
+      }
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+      iframe.title = btn.getAttribute('data-caption') || '動画';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      lbVideo.innerHTML = '';
+      lbVideo.appendChild(iframe);
+      lbVideo.hidden = false;
+      lbImg.hidden = true;
+      lbImg.removeAttribute('src');
+      lb.classList.add('is-video');
+      lbCap.textContent = btn.getAttribute('data-caption') || '';
+      lb.showModal();
+    });
+  });
+  // 閉じたら動画を止める
+  if (lb) lb.addEventListener('close', function () {
+    if (lbVideo) { lbVideo.innerHTML = ''; lbVideo.hidden = true; }
   });
 
   document.querySelectorAll('dialog.modal').forEach(function (dialog) {
